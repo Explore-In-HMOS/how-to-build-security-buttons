@@ -1,0 +1,100 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#000000"
+    },
+    {
+      "name": "page_background",
+      "value": "#121212"
+    },
+    {
+      "name": "field_background",
+      "value": "#1E1E1E"
+    },
+    {
+      "name": "panel_background",
+      "value": "#1E1E1E"
+    },
+    {
+      "name": "text_primary",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "text_body",
+      "value": "#E0E0E0"
+    },
+    {
+      "name": "text_muted",
+      "value": "#BDBDBD"
+    },
+    {
+      "name": "on_accent",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "command_button_background",
+      "value": "#1976D2"
+    },
+    {
+      "name": "secondary_button_background",
+      "value": "#2C2C2C"
+    },
+    {
+      "name": "primary_paste_background",
+      "value": "#1976D2"
+    },
+    {
+      "name": "primary_paste_border",
+      "value": "#90CAF9"
+    },
+    {
+      "name": "disabled_background",
+      "value": "#616161"
+    },
+    {
+      "name": "disabled_border",
+      "value": "#757575"
+    },
+    {
+      "name": "icon_only_foreground",
+      "value": "#90CAF9"
+    },
+    {
+      "name": "icon_only_background",
+      "value": "#0D47A1"
+    },
+    {
+      "name": "icon_only_border",
+      "value": "#64B5F6"
+    },
+    {
+      "name": "text_paste_foreground",
+      "value": "#212121"
+    },
+    {
+      "name": "text_paste_background",
+      "value": "#FBC02D"
+    },
+    {
+      "name": "position_paste_background",
+      "value": "#455A64"
+    },
+    {
+      "name": "success_text",
+      "value": "#A5D6A7"
+    },
+    {
+      "name": "success_background",
+      "value": "#1B5E20"
+    },
+    {
+      "name": "pending_text",
+      "value": "#FFE082"
+    },
+    {
+      "name": "pending_background",
+      "value": "#4E342E"
+    }
+  ]
+}

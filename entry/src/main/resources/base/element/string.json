@@ -1,0 +1,148 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "label"
+    },
+    {
+      "name": "pasteboard_permission_reason",
+      "value": "Read clipboard text only after the user taps the secure PasteButton."
+    },
+    {
+      "name": "font_family_harmonyos_sans",
+      "value": "HarmonyOS Sans"
+    },
+    {
+      "name": "status_initial",
+      "value": "Tap a secure paste control after copying text."
+    },
+    {
+      "name": "status_auth_failed",
+      "value": "Temporary paste authorization failed."
+    },
+    {
+      "name": "status_read_failed",
+      "value": "Pasteboard read failed."
+    },
+    {
+      "name": "status_auth_success",
+      "value": "Secure paste authorization succeeded."
+    },
+    {
+      "name": "status_no_primary_text",
+      "value": "Clipboard has no primary text."
+    },
+    {
+      "name": "status_enter_demo_text",
+      "value": "Enter demo text before copying."
+    },
+    {
+      "name": "status_write_failed",
+      "value": "Demo clipboard write failed."
+    },
+    {
+      "name": "status_demo_copied",
+      "value": "Demo text copied. Now try PasteButton."
+    },
+    {
+      "name": "status_controls_enabled",
+      "value": "Secure controls are interactive."
+    },
+    {
+      "name": "status_primary_disabled",
+      "value": "Primary PasteButton is disabled."
+    },
+    {
+      "name": "status_permission_granted",
+      "value": "Pasteboard permission granted."
+    },
+    {
+      "name": "status_permission_denied",
+      "value": "Pasteboard permission denied."
+    },
+    {
+      "name": "status_permission_failed",
+      "value": "Permission request failed."
+    },
+    {
+      "name": "page_title",
+      "value": "Secure Paste"
+    },
+    {
+      "name": "demo_text_placeholder",
+      "value": "Demo clipboard text"
+    },
+    {
+      "name": "copy_demo_button",
+      "value": "Copy"
+    },
+    {
+      "name": "pasted_text_placeholder",
+      "value": "Pasted text appears here"
+    },
+    {
+      "name": "enabled_label",
+      "value": "Enabled"
+    },
+    {
+      "name": "style_page_title",
+      "value": "Button Styles"
+    },
+    {
+      "name": "test_page_title",
+      "value": "Test Status"
+    },
+    {
+      "name": "test_passed_mark",
+      "value": "OK"
+    },
+    {
+      "name": "test_pending_mark",
+      "value": "--"
+    },
+    {
+      "name": "test_copy_ready",
+      "value": "Clipboard prepared"
+    },
+    {
+      "name": "test_permission_ready",
+      "value": "Permission path tested"
+    },
+    {
+      "name": "test_paste_ready",
+      "value": "Secure paste returned text"
+    },
+    {
+      "name": "test_disabled_ready",
+      "value": "Disabled state checked"
+    },
+    {
+      "name": "test_condition_title",
+      "value": "Work condition"
+    },
+    {
+      "name": "test_condition_summary",
+      "value": "Run on a foreground wearable app or emulator with pasteboard support. User tap is required for PasteButton authorization."
+    },
+    {
+      "name": "reset_test_button",
+      "value": "Reset test"
+    },
+    {
+      "name": "log_page_title",
+      "value": "Test Log"
+    },
+    {
+      "name": "request_permission_button",
+      "value": "Request permission"
+    }
+  ]
+}
